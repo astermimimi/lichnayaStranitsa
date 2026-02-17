@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Факты обо мне</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="center">
+        <!-- Навигация внутри блока -->
+        <div class="navigation">
+            <a href="index.html" class="nav-button">Главная</a>
+            <a href="facts.html" class="nav-button">Факты</a>
+            <a href="memes.html" class="nav-button">Мемы</a>
+            <a href="quotes.html" class="nav-button">Цитаты</a>
+        </div>
+
+        <h1> факты обо мне</h1>
+        <ol>
+            <li>я пытаюсь быть художником</li>
+            <li>у меня есть кошка, собака, жена и две крысы</li>
+            <li>я много гавкаю, но не кусаюсь</li>
+            <li>я не люблю зиму</li>
+            <li>у меня день рождения весной</li>
+            <li>через 4 года я буду жить в другой стране</li>
+        </ol>
+    </div>
+
+</body>
+</html>
+ф
